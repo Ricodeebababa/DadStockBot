@@ -1,10 +1,8 @@
 {
-  "client_id": "your_schwab_client_id_here",
-  "client_secret": "your_client_secret_here",
-  "redirect_uri": "https://localhost",
-  "discord_token": "your_discord_bot_token_here",
-  "channel_id": "your_discord_channel_id_here",
   "stocks": ["AAPL", "MSFT", "NVDA"],
   "short_ma": 50,
-  "long_ma": 200
+  "long_ma": 200,
+  "trade_amount": 100,
+  "cooldown_minutes": 30,
+  "log_file": "log.txt"
 }
