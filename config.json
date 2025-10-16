@@ -1,8 +1,9 @@
 {
-  "stocks": ["AAPL", "MSFT", "NVDA"],
+  "stocks": ["PLTR", "MU", "AMD", "CXM", "CFLT", "SOFI", "RIVN", "F", "T"],
   "short_ma": 50,
   "long_ma": 200,
   "trade_amount": 100,
   "cooldown_minutes": 30,
-  "log_file": "log.txt"
+  "log_file": "log.txt",
+  "strategy_notes": "Focus on high-volume, high-growth tech and EV plays under $40 per share for short-term swing or momentum trading. Adjust MA lengths as volatility changes."
 }
